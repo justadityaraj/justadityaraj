@@ -84,9 +84,9 @@ Both are free, signed and notarized. Grab the DMG for [Folderglass](https://gith
 **Shipped**
 
 <!-- releases starts -->
-[Switchboard Browser Picker 0.2.2](https://github.com/justadityaraj/switchboard-browser-picker/releases/tag/v0.2.2)<br><sub>29 Nov 2026</sub>
+[Folderglass 0.4.2](https://github.com/justadityaraj/folderglass/releases/tag/v0.4.2)<br><sub>30 Nov 2026</sub>
 
-[Folderglass 0.4.1](https://github.com/justadityaraj/folderglass/releases/tag/v0.4.1)<br><sub>28 Nov 2026</sub>
+[Switchboard Browser Picker 0.2.2](https://github.com/justadityaraj/switchboard-browser-picker/releases/tag/v0.2.2)<br><sub>29 Nov 2026</sub>
 
 [amazon-in-mcp v0.2.0](https://github.com/justadityaraj/amazon-in-mcp/releases/tag/v0.2.0)<br><sub>15 Nov 2026</sub>
 
