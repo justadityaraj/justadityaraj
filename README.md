@@ -99,11 +99,11 @@ Both are free, signed and notarized. Grab the DMG for [Folderglass](https://gith
 **Merged upstream**
 
 <!-- merged starts -->
+[homebox: Match global status filter to the per-entity query](https://github.com/sysadminsmedia/homebox/pull/1707)<br><sub>10 Dec 2026</sub>
+
 [scrutiny: Reject a scrutiny_uuid listed twice under devices](https://github.com/AnalogJ/scrutiny/pull/1148)<br><sub>23 Nov 2026</sub>
 
 [open-source-mac-os-apps: Add Switchboard](https://github.com/serhii-londar/open-source-mac-os-apps/pull/1667)<br><sub>23 Nov 2026</sub>
-
-[open-source-mac-os-apps: Add Folderglass](https://github.com/serhii-londar/open-source-mac-os-apps/pull/1721)<br><sub>22 Nov 2026</sub>
 <!-- merged ends -->
 
 [All my PRs](https://adityarajsingh.com/projects/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=merged_all_prs_link#contributions)
@@ -114,11 +114,11 @@ Both are free, signed and notarized. Grab the DMG for [Folderglass](https://gith
 **Writing**
 
 <!-- blog starts -->
+[Cloudflare Code Mode Explained (and Where I Think It's Overkill)](https://adityarajsingh.com/cloudflare-code-mode/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
+
 [How to Add an AI Search Bar to Your Website With Cloudflare AI Search](https://adityarajsingh.com/cloudflare-ai-search-bar-for-website/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
 
 [Lightpanda vs Firecrawl (I Self-Hosted the AI Browser on Proxmox and Benchmarked Both)](https://adityarajsingh.com/lightpanda-vs-firecrawl/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
-
-[How to Run Kronos on Windows (and the Timestamp Bug That Ruins Its Forecasts)](https://adityarajsingh.com/how-to-run-kronos-on-windows-and-the-timestamp-bug-that-ruins-its-forecasts/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
 <!-- blog ends -->
 
 [More on my blog](https://adityarajsingh.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_more_link)
