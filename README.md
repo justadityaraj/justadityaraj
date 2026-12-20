@@ -114,11 +114,11 @@ Both are free, signed and notarized. Grab the DMG for [Folderglass](https://gith
 **Writing**
 
 <!-- blog starts -->
+[How to Auto-Resume Chats After a Claude Code Usage Limit (Hook + launchd on macOS)](https://adityarajsingh.com/claude-code-usage-limit-auto-resume/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
+
 [ChatGPT Skydive vs Claude Computer Use: Faster Clicks or Fewer Clicks?](https://adityarajsingh.com/chatgpt-skydive-vs-claude-computer-use/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
 
 [Cloudflare Code Mode Explained (and Where I Think It's Overkill)](https://adityarajsingh.com/cloudflare-code-mode/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
-
-[How to Add an AI Search Bar to Your Website With Cloudflare AI Search](https://adityarajsingh.com/cloudflare-ai-search-bar-for-website/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_column)
 <!-- blog ends -->
 
 [More on my blog](https://adityarajsingh.com/?utm_source=github&utm_medium=profile&utm_campaign=readme&utm_content=writing_more_link)
